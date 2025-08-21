@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS</title>
+       <!-- external tailwind link
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+   <link rel="stylesheet" href="../src/output.css" class="css">
+</head>
+<body class="bg-pink-200">
+    <h1 class="bg-yellow-400">Welcome to tailwind css</h1>
+    <p class="mt-3 text-3xl text-red-700 bg-amber-200 ">Lorem ipsum dolor sit amet.
+    </p>
+    <div class="mt-4 ml-10">
+    <div class="w-100 h-10 rounded bg-green-200 text-center text-black-100">width</div>
+    </div>
+
+    <div class="flex mt-10 ..." >
+    <div class="w-1/6 bg-green-700 rounded-l h-10"></div>
+        <div class="w-5/6 bg-green-200 rounded-r h-10 text-center">w-5/6</div>
+    </div>
+  <div class="mt-10"></div>
+<!--card design-->
+   <div class="ml-10 flex bg-amber-100 w-80 h-20 justify-center p-3 rounded-lg shadow-xl">
+    <img  class="rounded-full w-22" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbj_zFTEzBYlt5XK7CXn2_9ADzRw4pUhmwf1IXBcdNr4lbjKRqQxGOhNA&s">
+    <div class="flex justify-center flex-col pl-8">
+        <p class="font-bold">Talan Dias</p>
+        <p class="text-gray-400 text-sm font-stretch-semi-condensed">UX Designer</p>
+    </div>
+   </div>
+
+   <!--another card-->
+ 
+   <div class="mt-10 rounded-lg w-60 border-gray-200 flex flex-col ml-10 bg-slate-100 shadow-4xl">
+    <div>
+        <img class="rounded-t-xl" src="https://cdn.pixabay.com/photo/2024/02/12/16/05/siguniang-mountain-8568913_1280.jpg" > 
+    </div>
+    <div class="mt-10 flex flex-col justify-center text-center mb-6">
+        <b class="text-pink-400 text-[10px]">4 days ago</b>
+        <h2 class="font-bold font-serif text-xl">Post One</h2>
+        <p class="text-[10px] mt-5 text-gray-400">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt rerum atque optio dolorem sed, numquam temporibus laboriosam reiciendis rem doloremque!</p>
+    </div>
+    <div class="flex flex-row justify-evenly gap-4 bg-pink-500 h-12 text-white rounded-b-lg text-[14px] divide-x-1 divide-black">
+       <div class="flex flex-col p-3 text-center">
+        <div>4<sup>th</sup></div> 
+        <div class="text-[8px] font-serif">READ</div>
+        </div>
+       <div class="flex flex-col p-3 text-center">
+        <div>5123</div> 
+        <div class="text-[8px] font-serif">VIEWS</div>
+        </div>
+       <div class="flex flex-col p-3 text-center">
+        <div>32</div> 
+        <div class="uppercase text-[8px] font-serif">Comments</div>
+        </div>
+    </div>
+   </div>
+ 
+</body>
+</html>
